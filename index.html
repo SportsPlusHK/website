@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
-<title>SportsPlus HK：香港的體能及重量訓練班、課程及服務</title>
-<meta name="description" content="SportsPlus HK（HKSports+）開辦體能及重量訓練班，提供體驗課程、恆常及校隊訓練、團隊建立工作坊、教練培訓、體育活動和訓練器材，以電郵查詢。">
+<title>HK SportsPlus：香港的體能及重量訓練班、課程及服務</title>
+<meta name="description" content="HK SportsPlus（HKSports+）開辦體能及重量訓練班，提供體驗課程、恆常及校隊訓練、團隊建立工作坊、教練培訓、體育活動和訓練器材，以電郵查詢。">
 <meta property="og:type" content="website">
-<meta property="og:title" content="SportsPlus HK：體能及重量訓練班、課程及服務">
+<meta property="og:title" content="HK SportsPlus：體能及重量訓練班、課程及服務">
 <meta property="og:description" content="九項課程及服務，由體驗課程到校隊訓練和訓練器材，電郵查詢。">
 <meta property="og:image" content="share.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -65,20 +65,8 @@
   #services .tile:last-child { --tile-ratio: 16 / 9; }
   #services .tile > p:not(.tile__en) { display: none; }
 }
-/* the pictures rest in black and white and take their colour on hover or keyboard focus (a touch screen keeps the black and white) */
-#services .tile__media { isolation: isolate; }
-#services .tile__media > img { filter: grayscale(1); transition: transform 600ms var(--ease), filter 450ms var(--ease); }
-#services .tile__media[data-mono]::after { content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none; opacity: 0;
-  background: linear-gradient(160deg, #e3a35d 0%, #7f9a8f 55%, #4f86a6 100%); mix-blend-mode: color; transition: opacity 450ms var(--ease); }
-@media (hover: hover) and (pointer: fine) {
-  #services .tile:hover .tile__media > img { filter: grayscale(0); }
-  #services .tile:hover .tile__media[data-mono]::after { opacity: .62; }
-}
-#services .tile:focus-visible .tile__media > img { filter: grayscale(0); }
-#services .tile:focus-visible .tile__media[data-mono]::after { opacity: .62; }
-@media (prefers-reduced-motion: reduce) { #services .tile__media > img, #services .tile__media[data-mono]::after { transition: none; } }
-/* Chinese has no spaces: the script below puts a break between words and none inside one, so no line ends mid-word */
-html.seg :is(main, footer) { word-break: keep-all; }
+/* the course and service pictures are in colour, unlike the black-and-white photographs elsewhere on the page */
+.nw { white-space: nowrap; }
 /* two-line texts break evenly, so no line ends on one or two characters */
 #services .tile > p, .mo-ph__ch p { text-wrap: balance; }
 .section-head p, .mo-ph__head p, .rows p { text-wrap: pretty; }
@@ -119,7 +107,7 @@ html.seg :is(main, footer) { word-break: keep-all; }
 <header class="nav nav--split">
   <div class="wrap nav__bar">
     <a class="skip-link" href="#top">跳到主要內容</a>
-    <a class="nav__logo" href="#top"><img src="assets/logo.png" width="32" height="32" alt="HKSports+">SportsPlus HK</a>
+    <a class="nav__logo" href="#top"><img src="assets/logo.png" width="32" height="32" alt="HKSports+">HK SportsPlus</a>
     <nav class="nav__links" aria-label="主選單">
       <div class="nav__item"><a class="nav__link" href="#services">課程及服務</a></div>
       <div class="nav__item"><a class="nav__link" href="#audiences">服務對象</a></div>
@@ -159,49 +147,49 @@ html.seg :is(main, footer) { word-break: keep-all; }
       </div>
       <div class="grid">
         <a class="tile span-4" href="#enquiry" data-service="體驗課程">
-          <div class="tile__media" data-mono><img src="assets/img/svc-taster.webp" srcset="assets/img/svc-taster-480.webp 480w, assets/img/svc-taster.webp 960w" sizes="(max-width: 639px) 45vw, (max-width: 1023px) 30vw, 411px" width="960" height="720" alt="膠地上放着一個壺鈴和一對運動鞋" loading="lazy" decoding="async"></div>
+          <div class="tile__media"><img src="assets/img/svc-taster.webp" srcset="assets/img/svc-taster-480.webp 480w, assets/img/svc-taster.webp 960w" sizes="(max-width: 639px) 45vw, (max-width: 1023px) 30vw, 411px" width="960" height="720" alt="膠地上放着一個壺鈴和一對運動鞋" loading="lazy" decoding="async"></div>
           <div class="tile__head"><h3 id="svc-1">體驗課程</h3></div>
           <p class="tile__en" lang="en">Taster Class</p>
           <p>先上一堂，試學蹲、推、拉，再決定報讀哪個課程。</p>
         </a>
         <a class="tile span-4" href="#enquiry" data-service="恆常及校隊訓練課程">
-          <div class="tile__media" data-mono><img src="assets/img/svc-regular.webp" srcset="assets/img/svc-regular-480.webp 480w, assets/img/svc-regular.webp 960w" sizes="(max-width: 639px) 45vw, (max-width: 1023px) 30vw, 411px" width="960" height="720" alt="學校體育館的木地板上排成一行的壺鈴，牆邊放着運動袋" loading="lazy" decoding="async"></div>
+          <div class="tile__media"><img src="assets/img/svc-regular.webp" srcset="assets/img/svc-regular-480.webp 480w, assets/img/svc-regular.webp 960w" sizes="(max-width: 639px) 45vw, (max-width: 1023px) 30vw, 411px" width="960" height="720" alt="學校體育館的木地板上排成一行的壺鈴，牆邊放着運動袋" loading="lazy" decoding="async"></div>
           <div class="tile__head"><h3 id="svc-2">恆常及校隊訓練課程</h3></div>
           <p class="tile__en" lang="en">Regular and School Team Training</p>
           <p>每星期固定上課，按比賽日程為學員和校隊編排體能訓練。</p>
         </a>
         <a class="tile span-4" href="#enquiry" data-service="特殊教育需要運動課程">
-          <div class="tile__media" data-mono><img src="assets/img/svc-sen.webp" srcset="assets/img/svc-sen-480.webp 480w, assets/img/svc-sen.webp 960w" sizes="(max-width: 639px) 45vw, (max-width: 1023px) 30vw, 411px" width="960" height="720" alt="安靜的活動室裏，軟墊積木搭成矮平衡木，後面是三個大健身球" loading="lazy" decoding="async"></div>
-          <div class="tile__head"><h3 id="svc-3">特殊教育需要運動課程</h3></div>
+          <div class="tile__media"><img src="assets/img/svc-sen.webp" srcset="assets/img/svc-sen-480.webp 480w, assets/img/svc-sen.webp 960w" sizes="(max-width: 639px) 45vw, (max-width: 1023px) 30vw, 411px" width="960" height="720" alt="安靜的活動室裏，軟墊積木搭成矮平衡木，後面是三個大健身球" loading="lazy" decoding="async"></div>
+          <div class="tile__head"><h3 id="svc-3"><span class="nw">特殊教育需要</span>運動課程</h3></div>
           <p class="tile__en" lang="en">Sports for Special Educational Needs</p>
           <p>按學生的能力調整動作、節奏和分組，一步一步學好。</p>
         </a>
         <a class="tile span-4" href="#enquiry" data-service="團隊建立工作坊">
-          <div class="tile__media" data-mono><img src="assets/img/svc-team.webp" srcset="assets/img/svc-team-480.webp 480w, assets/img/svc-team.webp 960w" sizes="(max-width: 639px) 45vw, (max-width: 1023px) 30vw, 411px" width="960" height="720" alt="空曠的室內場地上拉直的一條粗繩，旁邊一行錐筒" loading="lazy" decoding="async"></div>
+          <div class="tile__media"><img src="assets/img/svc-team.webp" srcset="assets/img/svc-team-480.webp 480w, assets/img/svc-team.webp 960w" sizes="(max-width: 639px) 45vw, (max-width: 1023px) 30vw, 411px" width="960" height="720" alt="空曠的室內場地上拉直的一條粗繩，旁邊一行錐筒" loading="lazy" decoding="async"></div>
           <div class="tile__head"><h3 id="svc-4">團隊建立工作坊</h3></div>
           <p class="tile__en" lang="en">Team Building Workshop</p>
           <p>以分組體能挑戰帶動合作，適合學校、公司和團體。</p>
         </a>
         <a class="tile span-4" href="#enquiry" data-service="教師及教練證書培訓">
-          <div class="tile__media" data-mono><img src="assets/img/svc-coach.webp" srcset="assets/img/svc-coach-480.webp 480w, assets/img/svc-coach.webp 960w" sizes="(max-width: 639px) 45vw, (max-width: 1023px) 30vw, 411px" width="960" height="720" alt="木長凳上的文件夾、哨子和碼錶，後面是啞鈴" loading="lazy" decoding="async"></div>
+          <div class="tile__media"><img src="assets/img/svc-coach.webp" srcset="assets/img/svc-coach-480.webp 480w, assets/img/svc-coach.webp 960w" sizes="(max-width: 639px) 45vw, (max-width: 1023px) 30vw, 411px" width="960" height="720" alt="木長凳上的文件夾、哨子和碼錶，後面是啞鈴" loading="lazy" decoding="async"></div>
           <div class="tile__head"><h3 id="svc-5">教師及教練證書培訓</h3></div>
           <p class="tile__en" lang="en">Teacher and Coach Certification</p>
           <p>教老師和教練安全地帶領體能及重量訓練。</p>
         </a>
         <a class="tile span-4" href="#enquiry" data-service="長者及樂齡服務">
-          <div class="tile__media" data-mono><img src="assets/img/svc-senior.webp" srcset="assets/img/svc-senior-480.webp 480w, assets/img/svc-senior.webp 960w" sizes="(max-width: 639px) 45vw, (max-width: 1023px) 30vw, 411px" width="960" height="720" alt="窗邊的一張木椅，旁邊踏台上放着一對輕啞鈴" loading="lazy" decoding="async"></div>
+          <div class="tile__media"><img src="assets/img/svc-senior.webp" srcset="assets/img/svc-senior-480.webp 480w, assets/img/svc-senior.webp 960w" sizes="(max-width: 639px) 45vw, (max-width: 1023px) 30vw, 411px" width="960" height="720" alt="窗邊的一張木椅，旁邊踏台上放着一對輕啞鈴" loading="lazy" decoding="async"></div>
           <div class="tile__head"><h3 id="svc-6">長者及樂齡服務</h3></div>
           <p class="tile__en" lang="en">Senior Fitness</p>
           <p>以力量和平衡練習，幫長者保持日常活動能力。</p>
         </a>
         <a class="tile span-4" href="#enquiry" data-service="大型體育活動／攤位嘉年華">
-          <div class="tile__media" data-mono><img src="assets/img/svc-carnival.webp" srcset="assets/img/svc-carnival-480.webp 480w, assets/img/svc-carnival.webp 960w" sizes="(max-width: 639px) 45vw, (max-width: 1023px) 30vw, 411px" width="960" height="720" alt="學校操場上一排白色帳篷，帳篷之間放着欄架和繩梯" loading="lazy" decoding="async"></div>
+          <div class="tile__media"><img src="assets/img/svc-carnival.webp" srcset="assets/img/svc-carnival-480.webp 480w, assets/img/svc-carnival.webp 960w" sizes="(max-width: 639px) 45vw, (max-width: 1023px) 30vw, 411px" width="960" height="720" alt="學校操場上一排白色帳篷，帳篷之間放着欄架和繩梯" loading="lazy" decoding="async"></div>
           <div class="tile__head"><h3 id="svc-7">大型體育活動&#8288;／攤位嘉年華</h3></div>
           <p class="tile__en" lang="en">Sports Events and Carnival Booths</p>
           <p>為學校及機構的運動日和嘉年華設計體能攤位。</p>
         </a>
         <a class="tile span-4" href="#enquiry" data-service="競技比賽">
-          <div class="tile__media" data-mono><img src="assets/img/svc-compete.webp" srcset="assets/img/svc-compete-480.webp 480w, assets/img/svc-compete.webp 1000w" sizes="(max-width: 639px) 45vw, (max-width: 1023px) 30vw, 411px" width="1000" height="750" alt="跑道上的白色線和漆在線道上的號碼 3" loading="lazy" decoding="async"></div>
+          <div class="tile__media"><img src="assets/img/svc-compete.webp" srcset="assets/img/svc-compete-480.webp 480w, assets/img/svc-compete.webp 960w" sizes="(max-width: 639px) 45vw, (max-width: 1023px) 30vw, 411px" width="1000" height="750" alt="跑道上的白色線和漆在線道上的號碼 3" loading="lazy" decoding="async"></div>
           <div class="tile__head"><h3 id="svc-8">競技比賽</h3></div>
           <p class="tile__en" lang="en">Competitions</p>
           <p>籌辦體能挑戰賽，讓學員在比賽中檢驗訓練成果。</p>
@@ -210,7 +198,7 @@ html.seg :is(main, footer) { word-break: keep-all; }
           <div class="tile__media"><img src="assets/img/photo-f103936836.webp" srcset="assets/img/photo-f103936836-480.webp 480w, assets/img/photo-f103936836.webp 768w" sizes="(max-width: 639px) 92vw, (max-width: 1023px) 30vw, 411px" width="768" height="576" alt="人造草地上一排大小不同的壺鈴，旁邊疊着槓鈴片" loading="lazy" decoding="async" data-source="stand-in" data-subject="stand-in"></div>
           <div class="tile__head"><h3 id="svc-9">提供訓練器材</h3></div>
           <p class="tile__en" lang="en">Training Equipment</p>
-          <p>按課程或活動帶備壺鈴、啞鈴和訓練墊，學校和機構毋須自行購置。</p>
+          <p>按課程或活動帶備壺鈴、啞鈴和<span class="nw">訓練墊</span>，學校和機構毋須自行購置。</p>
         </a>
       </div>
     </div>
@@ -334,18 +322,18 @@ html.seg :is(main, footer) { word-break: keep-all; }
         <div><h2 id="close-h">體能及重量訓練，到你的學校或機構</h2><p class="t-lead">不想填表格，也可以直接寄電郵到 info@sportsplus.com.hk。</p></div>
         <a class="btn btn--primary" href="mailto:info@sportsplus.com.hk">電郵查詢<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
       </div>
-      <p class="close__word" aria-hidden="true">SportsPlus HK</p>
+      <p class="close__word" aria-hidden="true">HK SportsPlus</p>
     </div>
     <div class="closing__links">
       <div class="grid">
         <div class="span-6 stack-4">
-          <p class="footer__lede">香港的體能及重量訓練班，為兒童及青少年、成人、長者、學校機構和運動員而設。</p>
+          <p class="footer__lede">香港的體能及重量訓練班，為<span class="nw">兒童及青少年</span>、成人、長者、學校機構和運動員而設。</p>
         </div>
         <div class="span-3 start-7 footer__col"><h3>頁面</h3><ul><li><a href="#services">課程及服務</a></li><li><a href="#audiences">服務對象</a></li><li><a href="#team">教練及合作</a></li><li><a href="#enquiry">查詢</a></li></ul></div>
         <div class="span-3 footer__col"><h3>聯絡</h3><ul><li><a href="mailto:info@sportsplus.com.hk">info@sportsplus.com.hk</a></li></ul></div>
       </div>
       <div class="footer__legal">
-        <span>&copy; 2026 SportsPlus HK（HKSports+）</span>
+        <span>&copy; 2026 HK SportsPlus（HKSports+）</span>
         <span class="credits">相片為示意圖，之後換成實拍：AI 生成；<a href="credits.html">另有兩張 Wikimedia Commons 相片，經修改</a></span>
       </div>
     </div>
