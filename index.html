@@ -65,10 +65,11 @@
   #services .tile:last-child { --tile-ratio: 16 / 9; }
   #services .tile > p:not(.tile__en) { display: none; }
 }
-/* the course and service pictures rest in black and white, like the rest of the page, and take their colour on hover or keyboard focus (a touch screen keeps the black and white) */
-#services .tile__media > img { filter: grayscale(1); transition: transform 600ms var(--ease), filter 450ms var(--ease); }
-@media (hover: hover) and (pointer: fine) { #services .tile:hover .tile__media > img { filter: grayscale(0); } }
-#services .tile:focus-visible .tile__media > img { filter: grayscale(0); }
+/* the course and service pictures: with a mouse they rest in black and white and take their colour on hover or keyboard focus; on a phone or tablet (no hover) they stay in colour */
+@media (hover: hover) and (pointer: fine) {
+  #services .tile__media > img { filter: grayscale(1); transition: transform 600ms var(--ease), filter 450ms var(--ease); }
+  #services .tile:hover .tile__media > img, #services .tile:focus-visible .tile__media > img { filter: grayscale(0); }
+}
 @media (prefers-reduced-motion: reduce) { #services .tile__media > img { transition: none; } }
 .nw { white-space: nowrap; }
 /* two-line texts break evenly, so no line ends on one or two characters */
